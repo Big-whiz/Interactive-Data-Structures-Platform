@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+backend/build/
+build/
+dist/
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Log files
+*.log
+backend_logs.txt
+build_log.txt
+compose_config.txt
+implementation_plan.md*
+
+# OS generated files
+Thumbs.db
